@@ -1,0 +1,50 @@
+PASS | Trie / empty structure | []
+PASS | Trie / inserted count | 6
+PASS | Trie / normal | [car, cat, care, call, can]
+PASS | Trie / exact | [dog]
+PASS | Trie / word also prefix | [car, care]
+PASS | Trie / no match | []
+PASS | Trie / case and spaces | [car, cat, care, call, can]
+PASS | Trie / empty prefix | []
+PASS | Trie / blank prefix | []
+PASS | Trie / numeric prefix | []
+PASS | Trie / null prefix | []
+PASS | Trie / non-English prefix | []
+PASS | Trie / duplicates and invalid insertion | 6
+PASS | Trie / first rank retained | [car, cat, care, call, can]
+PASS | Trie / frequency update | [call, car, cat, care, can]
+PASS | Trie / duplicate preserves frequency | [call, car, cat, care, can]
+PASS | Trie / frequency tie resolved by rank | [cat, call, car, care, can]
+PASS | Trie / unknown or invalid updates | [cat, call, car, care, can]
+PASS | Trie / six matches capped at five | [cat, call, car, care, can]
+PASS | Trie / previously hidden word can rise | [cap, cat, call, car, care]
+PASS | Trie / final size | 7
+PASS | LinearAutoComplete / empty structure | []
+PASS | LinearAutoComplete / inserted count | 6
+PASS | LinearAutoComplete / normal | [car, cat, care, call, can]
+PASS | LinearAutoComplete / exact | [dog]
+PASS | LinearAutoComplete / word also prefix | [car, care]
+PASS | LinearAutoComplete / no match | []
+PASS | LinearAutoComplete / case and spaces | [car, cat, care, call, can]
+PASS | LinearAutoComplete / empty prefix | []
+PASS | LinearAutoComplete / blank prefix | []
+PASS | LinearAutoComplete / numeric prefix | []
+PASS | LinearAutoComplete / null prefix | []
+PASS | LinearAutoComplete / non-English prefix | []
+PASS | LinearAutoComplete / duplicates and invalid insertion | 6
+PASS | LinearAutoComplete / first rank retained | [car, cat, care, call, can]
+PASS | LinearAutoComplete / frequency update | [call, car, cat, care, can]
+PASS | LinearAutoComplete / duplicate preserves frequency | [call, car, cat, care, can]
+PASS | LinearAutoComplete / frequency tie resolved by rank | [cat, call, car, care, can]
+PASS | LinearAutoComplete / unknown or invalid updates | [cat, call, car, care, can]
+PASS | LinearAutoComplete / six matches capped at five | [cat, call, car, care, can]
+PASS | LinearAutoComplete / previously hidden word can rise | [cap, cat, call, car, care]
+PASS | LinearAutoComplete / final size | 7
+PASS | Dataset / accepted count | 3
+PASS | Dataset / normalized words | [car, cat, dog]
+PASS | Dataset / original ranks | [0, 2, 5]
+PASS | LinearAutoComplete / records independent | [car, cat]
+PASS | Trie / synchronized update once | [cat, car]
+PASS | LinearAutoComplete / synchronized update once | [cat, car]
+PASS | Randomized / 100 queries against independent expected results | true
+ALL TESTS PASSED: 49 checks (including 100 randomized queries).

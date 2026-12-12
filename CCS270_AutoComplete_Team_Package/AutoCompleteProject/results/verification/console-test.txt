@@ -1,0 +1,22 @@
+Auto-Complete System | Loaded 7 unique words
+
+1. Trie  2. Linear Search  0. Exit
+Choice: Enter prefix: 1. car
+2. cat
+3. care
+4. call
+5. can
+Select number (0 to skip): You selected: can
+
+1. Trie  2. Linear Search  0. Exit
+Choice: Enter prefix: 1. can
+2. car
+3. cat
+4. care
+5. call
+Select number (0 to skip): 
+1. Trie  2. Linear Search  0. Exit
+Choice: Enter prefix: Invalid prefix. Enter English letters only.
+
+1. Trie  2. Linear Search  0. Exit
+Choice: Thank you for using the system.

@@ -1,0 +1,5 @@
+Source: team's console output supplied in conversation, 2026-12-10 (not a new execution).
+Dataset=data/google-10000-english.txt; accepted=10000; prefix=ca; search repetitions=100; Java=27; OS=Windows 11 amd64
+IDE: IntelliJ IDEA 2026.2.3
+Reported hardware: HP Laptop 15-fd0xxx, Intel Core i7-1355U, 10 cores, 12 logical processors, 16 GB RAM, Windows 11 Home.
+Process finished with exit code 0.

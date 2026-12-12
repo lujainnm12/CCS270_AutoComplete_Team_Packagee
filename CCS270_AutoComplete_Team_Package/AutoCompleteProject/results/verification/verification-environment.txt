@@ -1,0 +1,7 @@
+Packaging verification: OpenJDK 21 on Linux, javac --release 8.
+Source files compiled from a clean extracted archive; no source changes from the revised ZIP.
+49/49 correctness checks passed, including 100 seeded randomized queries.
+Console smoke test: both engines, selection synchronization and invalid prefix passed using demo-words.txt.
+Synthetic benchmark: all 20 rows / 100 measured trial values produced; not real-word measurements.
+Report verification: all 100 timing values and 20 means matched the team's reported console CSV; all means recalculated exactly.
+Real dataset download blocked in this environment; Windows download launcher has not been run here. The team's reported real-data run is preserved separately.

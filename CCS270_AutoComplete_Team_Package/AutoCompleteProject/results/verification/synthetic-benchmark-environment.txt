@@ -1,0 +1,1 @@
+Dataset=data/synthetic-10000.txt; accepted=10000; prefix=ca; search repetitions=100; Java=21.0.12.1; OS=Linux amd64
